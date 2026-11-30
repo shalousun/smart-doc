@@ -6,6 +6,23 @@ releases up to 3.1.2 were published from the archived
 [TongchengOpenSource/smart-doc](https://github.com/TongchengOpenSource/smart-doc) repository,
 and 4.0.0 onward from [smart-doc-group/smart-doc](https://github.com/smart-doc-group/smart-doc).
 
+## [4.0.2](https://github.com/smart-doc-group/smart-doc/compare/4.0.1...4.0.2) - 2026-11-30
+
+Maven coordinates: `com.github.shalousun:smart-doc:4.0.2`
+
+### Changed
+
+- chore: upgrade qdox to com.github.shalousun:qdox:2.2.0 ([#45](https://github.com/smart-doc-group/smart-doc/pull/45))
+- test: make the openapi parity fixture visible to the scanner ([#49](https://github.com/smart-doc-group/smart-doc/pull/49))
+- refactor: model openapi documents as objects ([#50](https://github.com/smart-doc-group/smart-doc/pull/50))
+- test: :white_check_mark: align escape tests with the HTML-preserving contract ([#52](https://github.com/smart-doc-group/smart-doc/pull/52))
+- chore: :memo: normalize CHANGELOG to Keep a Changelog layout and automate releases ([#55](https://github.com/smart-doc-group/smart-doc/pull/55))
+- chore: release 4.0.2 ([#56](https://github.com/smart-doc-group/smart-doc/pull/56))
+
+### Fixed
+
+- fix: :bug: fail fast on unsupported goal/framework combinations ([#53](https://github.com/smart-doc-group/smart-doc/pull/53))
+
 ## [4.0.1](https://github.com/smart-doc-group/smart-doc/compare/4.0.0...4.0.1) - 2026-10-31
 
 Maven coordinates: `com.github.shalousun:smart-doc:4.0.1`
